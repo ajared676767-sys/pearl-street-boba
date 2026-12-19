@@ -5,20 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pearl Street Boba</title>
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Pacifico&display=swap');
+
     body {
       margin: 0;
       padding: 1.5rem;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 0.85rem;
+      font-family: "Nunito", Arial, sans-serif;
+      font-size: 0.9rem;
       line-height: 1.5;
-      color: #222;
-      background: #f1f4f8;
+      color: #4b4038;
+      background: #f5ebe0;
       text-align: center;
     }
 
     h1 {
       margin: 0 0 0.35rem;
       font-size: 2rem;
+      font-family: "Pacifico", cursive;
+    }
+
+    h2,
+    h3,
+    .site-name {
+      font-family: "Pacifico", cursive;
     }
 
     header {
@@ -28,14 +37,14 @@
       gap: 0.5rem;
       margin: -1.5rem -1.5rem 1.5rem;
       padding: 1rem 1.5rem;
-      border-bottom: 1px solid #d5d5d5;
-      background: #f8fafc;
+      border-bottom: 1px solid #d6ccc2;
+      background: #edede9;
     }
 
     .site-name {
-      color: #000;
-      font-size: 2rem;
-      font-weight: bold;
+      color: #4b4038;
+      font-size: 2.35rem;
+      line-height: 1.15;
       white-space: nowrap;
     }
 
@@ -44,25 +53,38 @@
       flex-wrap: wrap;
       gap: 0.75rem;
       justify-content: center;
-      font-size: 1rem;
+      font-size: 0.95rem;
     }
 
     nav a {
-      color: #000;
+      color: #5c5048;
       text-decoration: none;
+      font-weight: 600;
     }
 
     .hero {
       margin: -1.5rem -1.5rem 1.5rem;
-      padding: 2rem 1.5rem;
-      background: #e8f0fa;
+      padding: 2.5rem 1.5rem 2.75rem;
+      background: #e3d5ca;
       text-align: center;
+      animation: hero-enter 0.45s ease-out both;
+    }
+
+    @keyframes hero-enter {
+      from {
+        opacity: 0;
+        transform: translateY(0.5rem);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     .hero-image {
       display: block;
       width: min(100%, 28rem);
-      height: 12rem;
+      height: 13rem;
       margin: 0 auto 1.5rem;
       object-fit: cover;
       border-radius: 0.5rem;
@@ -78,11 +100,20 @@
 
     .hero a {
       display: inline-block;
-      padding: 0.65rem 1rem;
-      color: #fff;
-      background: #315f8a;
+      padding: 0.75rem 1.2rem;
+      color: #4b4038;
+      background: #d5bdaf;
       text-decoration: none;
       border-radius: 0.25rem;
+      font-size: 1rem;
+      font-weight: 700;
+      transition: background-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .hero a:hover,
+    .hero a:focus-visible {
+      background: #d6ccc2;
+      transform: translateY(-2px) scale(1.02);
     }
 
     .drink-gallery {
@@ -104,9 +135,9 @@
     .info-row section {
       margin: 0.75rem 0;
       padding: 1rem;
-      border: 1px solid #c8d3e0;
+      border: 1px solid #d6ccc2;
       border-radius: 0.5rem;
-      background: #e7edf5;
+      background: #f5ebe0;
     }
 
     .info-row section h2 {
@@ -119,9 +150,9 @@
       max-width: 28rem;
       margin: 1.5rem auto;
       padding: 1rem;
-      border: 1px solid #c8d3e0;
+      border: 1px solid #d6ccc2;
       border-radius: 0.5rem;
-      background: #e7edf5;
+      background: #f5ebe0;
     }
 
     .location-card h2,
@@ -138,9 +169,16 @@
 
     .drink-card {
       overflow: hidden;
-      background: #e7edf5;
-      border: 1px solid #ddd;
+      background: #f5ebe0;
+      border: 1px solid #d6ccc2;
       border-radius: 0.35rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .drink-card:hover,
+    .drink-card:focus-within {
+      transform: translateY(-3px);
+      box-shadow: 0 0.35rem 0.8rem rgba(75, 64, 56, 0.14);
     }
 
     .drink-card img {
@@ -165,9 +203,20 @@
     }
 
     h2 {
-      margin: 1.75rem 0 0.5rem;
-      font-size: 1.2rem;
+      margin: 2.25rem 0 0.65rem;
+      font-size: 1.35rem;
       text-align: center;
+    }
+
+    #menu {
+      display: table;
+      margin: 2.75rem auto 1rem;
+      padding: 0.35rem 1.1rem 0.55rem;
+      color: #4b4038;
+      border-bottom: 3px solid #d5bdaf;
+      font-size: 2rem;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
     }
 
     p {
@@ -194,20 +243,31 @@
       justify-content: center;
     }
 
+    .option-group,
+    .topping-list + .option-group {
+      margin-top: 1.25rem;
+    }
+
+    .option-group p,
+    body > p {
+      margin-bottom: 0.35rem;
+      font-weight: 700;
+    }
+
     .topping-list li {
       margin: 0;
       padding: 0.5rem 0.75rem;
-      border: 1px solid #c8d3e0;
+      border: 1px solid #d6ccc2;
       border-radius: 999px;
-      background: #e7edf5;
+      background: #f5ebe0;
     }
 
     footer {
       margin: 2rem -1.5rem -1.5rem;
       padding: 1.5rem;
-      border-top: 1px solid #d5d5d5;
-      background: #e4eaf2;
-      color: #444;
+      border-top: 1px solid #d6ccc2;
+      background: #e3d5ca;
+      color: #5c5048;
       font-size: 0.9rem;
       text-align: center;
     }
@@ -215,6 +275,17 @@
     footer p {
       width: 100%;
       margin: 0 auto 0.35rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero {
+        animation: none;
+      }
+
+      .hero a,
+      .drink-card {
+        transition: none;
+      }
     }
 
     @media (max-width: 42rem) {
@@ -291,13 +362,6 @@
       </div>
     </article>
     <article class="drink-card">
-      <img src="images/strawberry.jpg" alt="Strawberry fruit tea" />
-      <div class="drink-card-content">
-        <h3>Strawberry Fruit Tea</h3>
-        <p>Bright strawberry flavor for a fresh, fruity sip. $5.50</p>
-      </div>
-    </article>
-    <article class="drink-card">
       <img src="images/layered.jpg" alt="Matcha latte with boba" />
       <div class="drink-card-content">
         <h3>Matcha Latte with Boba</h3>
@@ -312,31 +376,10 @@
       </div>
     </article>
     <article class="drink-card">
-      <img src="images/layered.jpg" alt="Mango green tea" />
-      <div class="drink-card-content">
-        <h3>Mango Green Tea</h3>
-        <p>Refreshing green tea brightened with tropical mango. $5.50</p>
-      </div>
-    </article>
-    <article class="drink-card">
       <img src="images/strawberry.jpg" alt="Honey lemon green tea" />
       <div class="drink-card-content">
         <h3>Honey Lemon Green Tea</h3>
         <p>Crisp green tea with a lightly sweet citrus finish. $5.25</p>
-      </div>
-    </article>
-    <article class="drink-card">
-      <img src="images/layered.jpg" alt="Wintermelon tea" />
-      <div class="drink-card-content">
-        <h3>Wintermelon Tea</h3>
-        <p>A mellow, refreshing tea with delicate sweetness. $5.00</p>
-      </div>
-    </article>
-    <article class="drink-card">
-      <img src="images/hero.jpg" alt="Milk tea held in front of flowering trees" />
-      <div class="drink-card-content">
-        <h3>Oolong Milk Tea</h3>
-        <p>Toasty oolong tea softened with creamy milk. $5.75</p>
       </div>
     </article>
   </div>
