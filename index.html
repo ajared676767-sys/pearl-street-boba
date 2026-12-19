@@ -16,7 +16,10 @@
       text-align: center;
     }
 
-    h1 { margin: 0 0 0.35rem; font-size: 2rem; }
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2rem;
+    }
 
     header {
       display: flex;
@@ -29,47 +32,204 @@
       background: #f8fafc;
     }
 
-    .site-name { color: #000; font-size: 2rem; font-weight: bold; white-space: nowrap; }
+    .site-name {
+      color: #000;
+      font-size: 2rem;
+      font-weight: bold;
+      white-space: nowrap;
+    }
 
-    nav { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; font-size: 1rem; }
-    nav a { color: #000; text-decoration: none; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      font-size: 1rem;
+    }
 
-    .hero { margin: -1.5rem -1.5rem 1.5rem; padding: 2rem 1.5rem; background: #e8f0fa; text-align: center; }
-    .hero-image { display: block; width: min(100%, 28rem); height: 12rem; margin: 0 auto 1.5rem; object-fit: cover; border-radius: 0.5rem; }
-    .hero h1 { font-size: 2.4rem; }
-    .hero p { margin: 0 auto 1.25rem; }
-    .hero a { display: inline-block; padding: 0.65rem 1rem; color: #fff; background: #315f8a; text-decoration: none; border-radius: 0.25rem; }
+    nav a {
+      color: #000;
+      text-decoration: none;
+    }
 
-    .drink-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; max-width: 42rem; margin: 0.5rem auto 1.25rem; }
-    .info-row { display: grid; grid-template-columns: 1fr; gap: 0; max-width: 42rem; margin: 0 auto; }
-    .info-row section { margin: 0.75rem 0; padding: 1rem; border: 1px solid #c8d3e0; border-radius: 0.5rem; background: #e7edf5; }
-    .info-row section h2 { margin-top: 0; }
+    .hero {
+      margin: -1.5rem -1.5rem 1.5rem;
+      padding: 2rem 1.5rem;
+      background: #e8f0fa;
+      text-align: center;
+    }
 
-    .location-card, .deals-card, .contact-card { max-width: 28rem; margin: 1.5rem auto; padding: 1rem; border: 1px solid #c8d3e0; border-radius: 0.5rem; background: #e7edf5; }
-    .location-card h2, .deals-card h2, .contact-card h2 { margin-top: 0; }
-    .location-card address { font-size: 1.15rem; font-style: normal; font-weight: bold; }
+    .hero-image {
+      display: block;
+      width: min(100%, 28rem);
+      height: 12rem;
+      margin: 0 auto 1.5rem;
+      object-fit: cover;
+      border-radius: 0.5rem;
+    }
 
-    .drink-card { overflow: hidden; background: #e7edf5; border: 1px solid #ddd; border-radius: 0.35rem; }
-    .drink-card img { display: block; width: 100%; height: 10rem; object-fit: cover; }
-    .drink-card-content { padding: 0.75rem; }
-    .drink-card h3 { margin: 0 0 0.25rem; font-size: 1rem; }
-    .drink-card p { margin: 0; font-size: 0.9rem; }
+    .hero h1 {
+      font-size: 2.4rem;
+    }
 
-    h2 { margin: 1.75rem 0 0.5rem; font-size: 1.2rem; text-align: center; }
-    p { margin: 0 auto 0.65rem; max-width: 36rem; }
-    ul { margin: 0 auto 0.75rem; padding-left: 0; list-style-position: inside; }
-    li { margin-bottom: 0.25rem; }
+    .hero p {
+      margin: 0 auto 1.25rem;
+    }
 
-    .topping-list { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: 42rem; list-style: none; justify-content: center; }
-    .topping-list li { margin: 0; padding: 0.5rem 0.75rem; border: 1px solid #c8d3e0; border-radius: 999px; background: #e7edf5; }
+    .hero a {
+      display: inline-block;
+      padding: 0.65rem 1rem;
+      color: #fff;
+      background: #315f8a;
+      text-decoration: none;
+      border-radius: 0.25rem;
+    }
 
-    footer { margin: 2rem -1.5rem -1.5rem; padding: 1.5rem; border-top: 1px solid #d5d5d5; background: #e4eaf2; color: #444; font-size: 0.9rem; text-align: center; }
-    footer p { width: 100%; margin: 0 auto 0.35rem; }
+    .drink-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      max-width: 42rem;
+      margin: 0.5rem auto 1.25rem;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      max-width: 42rem;
+      margin: 0 auto;
+    }
+
+    .info-row section {
+      margin: 0.75rem 0;
+      padding: 1rem;
+      border: 1px solid #c8d3e0;
+      border-radius: 0.5rem;
+      background: #e7edf5;
+    }
+
+    .info-row section h2 {
+      margin-top: 0;
+    }
+
+    .location-card,
+    .deals-card,
+    .contact-card {
+      max-width: 28rem;
+      margin: 1.5rem auto;
+      padding: 1rem;
+      border: 1px solid #c8d3e0;
+      border-radius: 0.5rem;
+      background: #e7edf5;
+    }
+
+    .location-card h2,
+    .deals-card h2,
+    .contact-card h2 {
+      margin-top: 0;
+    }
+
+    .location-card address {
+      font-size: 1.15rem;
+      font-style: normal;
+      font-weight: bold;
+    }
+
+    .drink-card {
+      overflow: hidden;
+      background: #e7edf5;
+      border: 1px solid #ddd;
+      border-radius: 0.35rem;
+    }
+
+    .drink-card img {
+      display: block;
+      width: 100%;
+      height: 10rem;
+      object-fit: cover;
+    }
+
+    .drink-card-content {
+      padding: 0.75rem;
+    }
+
+    .drink-card h3 {
+      margin: 0 0 0.25rem;
+      font-size: 1rem;
+    }
+
+    .drink-card p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    p {
+      margin: 0 auto 0.65rem;
+      max-width: 36rem;
+    }
+
+    ul {
+      margin: 0 auto 0.75rem;
+      padding-left: 0;
+      list-style-position: inside;
+    }
+
+    li {
+      margin-bottom: 0.25rem;
+    }
+
+    .topping-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      max-width: 42rem;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .topping-list li {
+      margin: 0;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid #c8d3e0;
+      border-radius: 999px;
+      background: #e7edf5;
+    }
+
+    footer {
+      margin: 2rem -1.5rem -1.5rem;
+      padding: 1.5rem;
+      border-top: 1px solid #d5d5d5;
+      background: #e4eaf2;
+      color: #444;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    footer p {
+      width: 100%;
+      margin: 0 auto 0.35rem;
+    }
 
     @media (max-width: 42rem) {
-      header { flex-direction: column; }
-      .drink-gallery { grid-template-columns: repeat(2, 1fr); }
-      .info-row { grid-template-columns: 1fr; gap: 0; }
+      header {
+        flex-direction: column;
+      }
+
+      .drink-gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .info-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
     }
   </style>
 </head>
@@ -109,29 +269,122 @@
 
   <h2 id="menu">Menu</h2>
   <div class="drink-gallery" aria-label="Featured drinks">
-    <article class="drink-card"><img src="images/milk-tea.jpg" alt="Classic milk tea with boba" /><div class="drink-card-content"><h3>Classic Milk Tea</h3><p>Rich black tea, creamy milk, and soft boba pearls. $5.50</p></div></article>
-    <article class="drink-card"><img src="images/brown-sugar-cup.jpg" alt="Brown sugar milk tea with boba" /><div class="drink-card-content"><h3>Brown Sugar Milk Tea</h3><p>Silky milk tea layered with warm brown sugar flavor. $6.00</p></div></article>
-    <article class="drink-card"><img src="images/taro.jpg" alt="Taro milk tea" /><div class="drink-card-content"><h3>Taro Milk Tea</h3><p>A smooth, lightly sweet favorite with a nutty finish. $6.00</p></div></article>
-    <article class="drink-card"><img src="images/strawberry.jpg" alt="Strawberry fruit tea" /><div class="drink-card-content"><h3>Strawberry Fruit Tea</h3><p>Bright strawberry flavor for a fresh, fruity sip. $5.50</p></div></article>
-    <article class="drink-card"><img src="images/layered.jpg" alt="Matcha latte with boba" /><div class="drink-card-content"><h3>Matcha Latte with Boba</h3><p>Earthy matcha balanced with creamy milk and boba. $6.25</p></div></article>
-    <article class="drink-card"><img src="images/brown-sugar.jpg" alt="Thai tea" /><div class="drink-card-content"><h3>Thai Tea</h3><p>Bold, fragrant tea with a smooth creamy finish. $5.75</p></div></article>
-    <article class="drink-card"><img src="images/layered.jpg" alt="Mango green tea" /><div class="drink-card-content"><h3>Mango Green Tea</h3><p>Refreshing green tea brightened with tropical mango. $5.50</p></div></article>
-    <article class="drink-card"><img src="images/strawberry.jpg" alt="Honey lemon green tea" /><div class="drink-card-content"><h3>Honey Lemon Green Tea</h3><p>Crisp green tea with a lightly sweet citrus finish. $5.25</p></div></article>
-    <article class="drink-card"><img src="images/layered.jpg" alt="Wintermelon tea" /><div class="drink-card-content"><h3>Wintermelon Tea</h3><p>A mellow, refreshing tea with delicate sweetness. $5.00</p></div></article>
-    <article class="drink-card"><img src="images/hero.jpg" alt="Milk tea held in front of flowering trees" /><div class="drink-card-content"><h3>Oolong Milk Tea</h3><p>Toasty oolong tea softened with creamy milk. $5.75</p></div></article>
+    <article class="drink-card">
+      <img src="images/milk-tea.jpg" alt="Classic milk tea with boba" />
+      <div class="drink-card-content">
+        <h3>Classic Milk Tea</h3>
+        <p>Rich black tea, creamy milk, and soft boba pearls. $5.50</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/brown-sugar-cup.jpg" alt="Brown sugar milk tea with boba" />
+      <div class="drink-card-content">
+        <h3>Brown Sugar Milk Tea</h3>
+        <p>Silky milk tea layered with warm brown sugar flavor. $6.00</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/taro.jpg" alt="Taro milk tea" />
+      <div class="drink-card-content">
+        <h3>Taro Milk Tea</h3>
+        <p>A smooth, lightly sweet favorite with a nutty finish. $6.00</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/strawberry.jpg" alt="Strawberry fruit tea" />
+      <div class="drink-card-content">
+        <h3>Strawberry Fruit Tea</h3>
+        <p>Bright strawberry flavor for a fresh, fruity sip. $5.50</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/layered.jpg" alt="Matcha latte with boba" />
+      <div class="drink-card-content">
+        <h3>Matcha Latte with Boba</h3>
+        <p>Earthy matcha balanced with creamy milk and boba. $6.25</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/brown-sugar.jpg" alt="Thai tea" />
+      <div class="drink-card-content">
+        <h3>Thai Tea</h3>
+        <p>Bold, fragrant tea with a smooth creamy finish. $5.75</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/layered.jpg" alt="Mango green tea" />
+      <div class="drink-card-content">
+        <h3>Mango Green Tea</h3>
+        <p>Refreshing green tea brightened with tropical mango. $5.50</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/strawberry.jpg" alt="Honey lemon green tea" />
+      <div class="drink-card-content">
+        <h3>Honey Lemon Green Tea</h3>
+        <p>Crisp green tea with a lightly sweet citrus finish. $5.25</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/layered.jpg" alt="Wintermelon tea" />
+      <div class="drink-card-content">
+        <h3>Wintermelon Tea</h3>
+        <p>A mellow, refreshing tea with delicate sweetness. $5.00</p>
+      </div>
+    </article>
+    <article class="drink-card">
+      <img src="images/hero.jpg" alt="Milk tea held in front of flowering trees" />
+      <div class="drink-card-content">
+        <h3>Oolong Milk Tea</h3>
+        <p>Toasty oolong tea softened with creamy milk. $5.75</p>
+      </div>
+    </article>
   </div>
 
   <p>Toppings:</p>
   <ul class="topping-list">
-    <li>Classic boba pearls - +$0.75</li><li>Brown sugar pearls - +$1.00</li><li>Lychee jelly - +$0.75</li><li>Aloe jelly - +$0.75</li><li>Pudding - +$0.75</li>
+    <li>Classic boba pearls - +$0.75</li>
+    <li>Brown sugar pearls - +$1.00</li>
+    <li>Lychee jelly - +$0.75</li>
+    <li>Aloe jelly - +$0.75</li>
+    <li>Pudding - +$0.75</li>
   </ul>
 
-  <div class="option-group"><p><strong>Sweetness</strong></p><ul class="topping-list"><li>0%</li><li>30%</li><li>50%</li><li>70%</li><li>100%</li></ul></div>
-  <div class="option-group"><p><strong>Ice</strong></p><ul class="topping-list"><li>Extra ice</li><li>Regular ice</li><li>Less ice</li></ul></div>
+  <div class="option-group">
+    <p><strong>Sweetness</strong></p>
+    <ul class="topping-list">
+      <li>0%</li>
+      <li>30%</li>
+      <li>50%</li>
+      <li>70%</li>
+      <li>100%</li>
+    </ul>
+  </div>
 
-  <section class="location-card"><h2 id="location">Location</h2><address>418 Pearl Street</address></section>
-  <section class="deals-card"><h2>Deals</h2><p>Student discount on classic milk tea on weekday afternoons</p></section>
-  <section class="contact-card"><h2 id="contact">Contact</h2><p>Email: kai@pearlstreetboba.example</p><p>Phone: (555) 014-2288</p></section>
+  <div class="option-group">
+    <p><strong>Ice</strong></p>
+    <ul class="topping-list">
+      <li>Extra ice</li>
+      <li>Regular ice</li>
+      <li>Less ice</li>
+    </ul>
+  </div>
+
+  <section class="location-card">
+    <h2 id="location">Location</h2>
+    <address>418 Pearl Street</address>
+  </section>
+
+  <section class="deals-card">
+    <h2>Deals</h2>
+    <p>Student discount on classic milk tea on weekday afternoons</p>
+  </section>
+
+  <section class="contact-card">
+    <h2 id="contact">Contact</h2>
+    <p>Email: kai@pearlstreetboba.example</p>
+    <p>Phone: (555) 014-2288</p>
+  </section>
 
   <footer>
     <p><strong>Pearl Street Boba</strong> · 418 Pearl Street</p>
